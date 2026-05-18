@@ -1169,7 +1169,7 @@ const LocalLoraGalleryNode = {
 
                 window.requestAnimationFrame(() => {
                     widgetContainer.style.height = targetHeight + "px";
-                    widgetContainer.style.width = "100%";
+                    widgetContainer.style.width = (node_instance.size[0] - 20) + "px";
                 });
             };
 
