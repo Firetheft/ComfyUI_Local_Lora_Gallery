@@ -60,6 +60,7 @@ It also features optional integration with **[comfyui-nunchaku](https://github.c
 
   * **Visual LoRA Selection**: Displays your LoRAs as cards with preview images.
   * **Multi-LoRA Stacking**: Click to add or remove multiple LoRAs to a stack, which are then applied in sequence.
+  * **Random LoRA Selection**: Roll a random LoRA from the current preset (seed-based for reproducible workflows), or feed an explicit index to pick a specific LoRA.
   * **Advanced Tag Management**:
       * Add or remove tags for each LoRA directly within the UI.
       * **Batch edit tags**: Select multiple LoRAs (`Ctrl+Click` the pencil icon) and edit their common tags simultaneously.
